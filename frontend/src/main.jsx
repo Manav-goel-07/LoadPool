@@ -3,3 +3,7 @@ import App from "./App";
 import "leaflet/dist/leaflet.css";
 import "./index.css";
 createRoot(document.getElementById("root")).render(<App />);
+
+import "./public.css";
+
+import "./workspace.css";
